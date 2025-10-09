@@ -87,7 +87,7 @@ class LocalFileManager {
         do {
             try data.write(to: path)
             print(path)
-            return "Seccsess saving!"
+            return "Success saving!"
         } catch let error {
             return "Error saving: \(error)"
         }
