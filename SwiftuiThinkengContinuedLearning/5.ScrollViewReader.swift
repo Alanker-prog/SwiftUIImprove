@@ -5,6 +5,8 @@
 //  Created by Алан Парастаев on 11.09.2025.
 //
 
+//MARK: ScrollViewReader Устарел! Новая версия ScrollViewPaging смотреть урок №34
+
 import SwiftUI
 
 struct ScrollViewReaderBootcamp: View {
